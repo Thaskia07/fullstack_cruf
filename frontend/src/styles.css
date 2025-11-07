@@ -1,0 +1,64 @@
+body {
+  font-family: system-ui, sans-serif;
+  padding: 20px;
+  background-color: #f8fafc; /* warna latar lembut */
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff; /* latar kontainer putih */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background-color: #f9fafb; /* warna dasar tabel */
+}
+
+th {
+  background-color: #2563eb; /* biru cerah */
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+tr:nth-child(even) {
+  background-color: #eef2ff; /* warna baris genap */
+}
+
+input {
+  padding: 8px;
+  margin: 4px 0;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  width: calc(100% - 16px);
+}
+
+button {
+  padding: 8px 16px;
+  margin: 4px 0;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #1e40af; /* biru lebih gelap saat hover */
+}
+
+
+
